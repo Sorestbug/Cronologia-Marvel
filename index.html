@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Timeline Marvel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="header-top">
+      <h1>Timeline Marvel</h1>
+      <div id="progress-container">
+        <div id="progress-bar"></div>
+        <span id="progress-text">0% visto</span>
+      </div>
+    </div>
+
+    <div class="header-controls">
+      <div class="filters">
+        <span class="filter-label">Filtrar:</span>
+        <label class="toggle-switch"><input type="checkbox" id="filter-movie" checked><span class="slider"></span> Películas</label>
+        <label class="toggle-switch"><input type="checkbox" id="filter-series" checked><span class="slider"></span> Series</label>
+        <label class="toggle-switch"><input type="checkbox" id="filter-oneshot" checked><span class="slider"></span> One-Shots</label>
+        <label class="toggle-switch"><input type="checkbox" id="filter-animated" checked><span class="slider"></span> Animación</label>
+        <label class="toggle-switch"><input type="checkbox" id="filter-special" checked><span class="slider"></span> Especiales</label>
+        <span class="filter-divider">|</span>
+        <label class="toggle-switch"><input type="checkbox" id="filter-canon" checked><span class="slider"></span> Solo Canon</label>
+      </div>
+      <div id="legend"></div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Panel de control de universos (Izquierda) -->
+    <aside id="sidebar">
+      <div class="sidebar-header">
+        <h2>Universos</h2>
+      </div>
+      <div id="universe-list"></div>
+    </aside>
+
+    <!-- Gráfico (Centro) -->
+    <div id="graph-wrap">
+      <svg id="graph"></svg>
+    </div>
+
+    <!-- Ficha de detalles (Derecha) -->
+    <aside id="panel" class="hidden">
+      <button id="panel-close" aria-label="Cerrar">✕</button>
+      <img id="panel-poster" alt="" />
+      <h2 id="panel-title"></h2>
+      <ul id="panel-meta"></ul>
+      <p id="panel-notes"></p>
+      <div id="panel-requires"></div>
+      <div id="panel-required-by"></div>
+    </aside>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
